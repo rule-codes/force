@@ -1,10 +1,31 @@
 # force
 
-Use this package when a value is force: a push or a pull, such as a string's tension. Start from `Force`, a kind of quantity of quantity, and make an amount with `Force.newtons(_:)`; it is a `Force.Value<Scalar>`, a `Tagged<Force, Scalar>`.
+Use this package when a value is force: a push or a pull, such as a string's tension.
 
-## Laws
+Class: atom.
 
-- An amount of force is stored in newtons, the coherent SI unit, and is laid out exactly as its scalar.
-- Its dimension is length: 1, mass: 1, time: -2 (exponents of the base dimensions).
-- Amounts of force add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- A mass times an acceleration is a force (F = m a), in either order, and a force over a mass is an acceleration and over an acceleration a mass.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/force", branch: "main")`
+- `.product(name: "Force", package: "force")`
+
+## Products
+
+- `Force` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Force
+
+- `Force` (enum)
+- `Force.Value` (typealias)
