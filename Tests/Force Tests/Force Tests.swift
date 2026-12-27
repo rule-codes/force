@@ -15,8 +15,8 @@ extension `Force Tests` {
     }
 
     @Suite struct `A force is a mass times an acceleration` {
-        @Test func `Its dimension balances`() {
-            #expect(Force.dimension == Mass.dimension * Acceleration.dimension)
+        @Test func `Its dimension balances`() throws {
+            #expect(try Force.dimension == Mass.dimension * Acceleration.dimension)
         }
 
         @Test func `F = m a, in both orders, and back`() {
